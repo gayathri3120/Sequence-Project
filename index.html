@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sequence</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1>Sequence</h1><span id="top"></span><span><button data-a="help">How to play</button> <button data-a="mute" id="mute">Sound on</button></span></header>
+<main id="app">Connecting…</main><div id="toast" role="status"></div>
+<dialog id="help"><h2>How to play</h2>
+<p><b>Get five in a row</b> across, down or diagonally.</p><p class="demo"><i class="blue"></i><i class="blue"></i><i class="blue"></i><i class="blue"></i><i class="blue"></i></p>
+<p><b>Corners are free</b> for everyone, so you only need four chips beside one.</p><p class="demo"><i class="star">★</i><i class="pink"></i><i class="pink"></i><i class="pink"></i><i class="pink"></i></p>
+<p><b>Your turn:</b> tap a card, tap a matching square (it turns grey), then tap it again. A new card is drawn for you.</p>
+<p><b class="jack">J♦ J♣</b> Two-eyed jacks are wild: place on any empty square.</p>
+<p><b class="jack">J♠ J♥</b> One-eyed jacks remove an opponent’s chip, unless it is part of a sequence.</p>
+<p><b>Winning:</b> usually 2 sequences with two teams and 1 with three teams. The host can change this. Two of your sequences may share one square.</p>
+<p>Dead cards (both squares taken) are swapped automatically. If you leave the page, a bot plays for you after 30 seconds.</p>
+<button data-a="close">Got it</button></dialog>
+<script src="/client.js"></script></body></html>
